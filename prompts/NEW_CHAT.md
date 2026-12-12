@@ -1,2 +1,4 @@
 # Bootstrap V0.0.3
 Read-only, pin HEAD of phuongndfree/AI-Ready-Commerce-Platform. Read START_HERE.md, AGENTS.md, docs/PROJECT_STATE.md, docs/DECISIONS.md, docs/ROADMAP.md, docs/KNOWN_ISSUES.md, docs/TEST_REPORT.md, docs/14_LLM_GOVERNANCE.md, docs/15_CONTEXT_INTEGRITY.md, tasks/TASK_INDEX.md, active task, handover/CURRENT.md. Report path/ref/READ-PARTIAL-UNAVAILABLE/blob SHA if available/evidence heading. Missing mandatory file: report and stop writes, request snapshot. Report version, strategy, approval vs implementation, blockers, next task/acceptance. No changes until owner instruction and task gate. Load additional context by relevance.
+
+Default CONCISE per AGENTS.md: compact manifest (one row per required file), brief state/blocker/next action; read docs/19_MODEL_ROUTING.md and docs/20_TOKEN_EFFICIENCY.md when selecting models or optimizing context. Do not omit mandatory evidence. No full file dumps.

@@ -17,4 +17,5 @@ Approval: PROPOSED/APPROVED/REJECTED/SUPERSEDED. Implementation: NOT_STARTED/IN_
 |D12|Short branches/PR|PROPOSED|NOT_STARTED| |
 |D13|Git source of state/handoff|APPROVED|IMPLEMENTED|Owner request|
 |D14|V0.0.3 governance docs only|APPROVED|IMPLEMENTED|Owner explicitly agreed 12/12/2026|
+|D15|Concise execution, token efficiency and advisory model routing|APPROVED|IMPLEMENTED|Owner explicitly agreed 12/12/2026; docs only, effectiveness unverified|
 ADR: context, alternatives, owner evidence/date, consequences, rollback. D14 does not approve MVP/stack/budget.
