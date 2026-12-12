@@ -16,5 +16,6 @@ Base `cbebf3d2e56744c75f93c9d1a28786990777fa15`. Windows x86-64, Node.js 24.24.0
 | `node scripts/smoke.mjs` | PASS, health/Admin HTTP 200 và ba sản phẩm có giá trong HTML SSR |
 | `pg_dump` + `pg_restore --exit-on-error` | PASS, DB đích có đúng ba product handle |
 | Image Node và PostgreSQL | Có manifest Linux amd64 và arm64 |
-| Docker Compose runtime và đo tài nguyên | NOT_RUN local, máy Windows thiếu Docker/WSL. Workflow CI kiểm tra hai hạng mục này. |
+| Docker Compose runtime | PASS trên [GitHub Actions Linux x86-64](https://github.com/phuongndfree/AI-Ready-Commerce-Platform/actions/runs/48996939348), commit `0b0191ffbeb6f5bbf495e313c1cff28ca7e455a5`. Checkout sạch, build, migration, seed và seed lại, HTTP smoke, sao lưu/phục hồi. Local Windows thiếu Docker/WSL. |
+| Bộ nhớ container | Snapshot CI sau smoke, chưa chạy tải. Backend 222,6 MiB, PostgreSQL 78,57 MiB, storefront 125,9 MiB. |
 | Oracle ARM64 staging | NOT_RUN, chờ có VM. |
