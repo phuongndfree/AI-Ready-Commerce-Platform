@@ -1,3 +1,3 @@
 # Handover
 
-V0.1 PoC, branch `feature/t002-commerce-poc`, base `cbebf3d2e56744c75f93c9d1a28786990777fa15`. T001 và T002 DONE. Chạy thử từ `poc/README.md`. Kết quả Windows native và [CI Docker Compose](https://github.com/phuongndfree/AI-Ready-Commerce-Platform/actions/runs/48996939348) tại `docs/TEST_REPORT.md`. Oracle ARM64 staging chờ có VM. T003 chờ duyệt phạm vi admin cập nhật SKU, giá/tồn và COD giả lập. D15 concise reporting và model routing advisory áp dụng tiếp.
+V0.1 PoC, nhánh `feature/t003-demo-checkout` dựa trên `60aaf1c0af3f2fefeb4123628a4d9cf98f3c5d07` của T002. T001 và T002 DONE. T003 VERIFICATION với Admin SKU, giá/tồn, giỏ và COD giả lập. Chạy thử từ `poc/README.md`. Xem kết quả tại `docs/TEST_REPORT.md`. Oracle ARM64 staging chờ có VM.
