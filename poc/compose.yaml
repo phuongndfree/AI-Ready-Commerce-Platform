@@ -1,0 +1,59 @@
+name: arcp-poc
+services:
+  db:
+    image: postgres:17.12-bookworm
+    environment:
+      POSTGRES_DB: arcp
+      POSTGRES_USER: arcp
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Generate poc/.env first}
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "arcp", "-d", "arcp"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+    volumes:
+      - postgres:/var/lib/postgresql/data
+  backend:
+    build:
+      context: .
+      target: backend
+    environment:
+      DATABASE_URL: postgres://arcp:${POSTGRES_PASSWORD:?Generate poc/.env first}@db:5432/arcp
+      JWT_SECRET: ${JWT_SECRET:?Generate poc/.env first}
+      COOKIE_SECRET: ${COOKIE_SECRET:?Generate poc/.env first}
+      POC_CONFIG_PATH: /runtime/store.json
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:9000:9000"
+    volumes:
+      - runtime:/runtime
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:9000/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 1m
+  storefront:
+    build:
+      context: .
+      target: storefront
+    environment:
+      MEDUSA_BACKEND_URL: http://backend:9000
+      POC_CONFIG_PATH: /runtime/store.json
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - runtime:/runtime:ro
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 10s
+      timeout: 8s
+      retries: 6
+volumes:
+  postgres:
+  runtime:

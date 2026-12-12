@@ -1,0 +1,34 @@
+{
+  "name": "@arcp/backend",
+  "private": true,
+  "scripts": {
+    "build": "medusa build",
+    "start": "medusa start",
+    "migrate": "medusa db:migrate",
+    "seed": "medusa exec ./src/scripts/seed.ts"
+  },
+  "dependencies": {
+    "@medusajs/admin-sdk": "2.23.2",
+    "@medusajs/admin-shared": "2.23.2",
+    "@medusajs/cli": "2.23.2",
+    "@medusajs/dashboard": "2.23.2",
+    "@medusajs/framework": "2.23.2",
+    "@medusajs/medusa": "2.23.2",
+    "@medusajs/ui": "4.3.2",
+    "@tanstack/react-query": "5.107.1",
+    "react-i18next": "18.0.1",
+    "react-router-dom": "7.18.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.0.0",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ts-node": "10.9.2",
+    "tsconfig-paths": "4.2.0",
+    "typescript": "6.0.3",
+    "vite": "8.3.8"
+  }
+}

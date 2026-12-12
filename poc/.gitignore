@@ -1,0 +1,9 @@
+node_modules/
+.pnpm-store/
+.next/
+.medusa/
+.env
+.env.*
+!.env.example
+.runtime/
+*.dump

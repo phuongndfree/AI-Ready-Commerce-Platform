@@ -1,0 +1,54 @@
+name: Commerce PoC
+
+on:
+  push:
+    branches: ["feature/t002-commerce-poc"]
+    paths: ["poc/**", ".github/workflows/poc.yml"]
+  pull_request:
+    paths: ["poc/**", ".github/workflows/poc.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: poc
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Test storefront catalog client
+        run: node --test tests/*.test.mjs
+
+      - name: Build and start the PoC
+        run: |
+          node scripts/init-env.mjs
+          docker compose config --quiet
+          docker compose up --build --wait --wait-timeout 300
+
+      - name: Check storefront, admin and repeated seed
+        run: |
+          node scripts/smoke.mjs
+          docker compose exec -T backend pnpm seed
+          node scripts/smoke.mjs
+
+      - name: Verify database backup and restore
+        run: |
+          docker compose exec -T db pg_dump -U arcp -Fc -f /tmp/arcp.dump arcp
+          docker compose exec -T db createdb -U arcp arcp_restore
+          docker compose exec -T db pg_restore -U arcp --exit-on-error -d arcp_restore /tmp/arcp.dump
+          handles=$(docker compose exec -T db psql -U arcp -d arcp_restore -Atc "SELECT string_agg(handle, ',' ORDER BY handle) FROM product")
+          test "$handles" = "hop-qua-go,linh-chi-kho,thiep-thu-cong"
+          docker stats --no-stream $(docker compose ps -q)
+
+      - name: Show container logs on failure
+        if: failure()
+        run: docker compose logs --no-color --tail 30
+
+      - name: Stop containers
+        if: always()
+        run: docker compose down
