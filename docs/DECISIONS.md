@@ -18,4 +18,5 @@ Approval: PROPOSED/APPROVED/REJECTED/SUPERSEDED. Implementation: NOT_STARTED/IN_
 |D13|Git source of state/handoff|APPROVED|IMPLEMENTED|Owner request|
 |D14|V0.0.3 governance docs only|APPROVED|IMPLEMENTED|Owner explicitly agreed 12/12/2026|
 |D15|Concise execution, token efficiency and advisory model routing|APPROVED|IMPLEMENTED|Owner explicitly agreed 12/12/2026; docs only, effectiveness unverified|
+|D16|Local T002 PoC: Next.js + Medusa + PostgreSQL, three sample SKUs, zero spend, defer Payload|APPROVED|IMPLEMENTED|Owner confirmed proposed scope 12/12/2026; see T001 and TEST_REPORT. Production stack approval belongs to T005.|
 ADR: context, alternatives, owner evidence/date, consequences, rollback. D14 does not approve MVP/stack/budget.

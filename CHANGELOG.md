@@ -1,4 +1,7 @@
 # Changelog
+## V0.1 PoC in development
+Owner duyệt T001 và phạm vi T002 local. Thêm storefront Next.js, Medusa Admin, seed ba SKU, PostgreSQL, Compose và workflow kiểm thử.
+
 ## V0.0.3 — 12/12/2026
 Governance follow-up: owner approved concise execution, token efficiency and advisory model routing; no application scope change.
 Owner approved governance: decision gates, task registry, progressive context, concurrency, analytics validation, evidence-based tests. Docs only.

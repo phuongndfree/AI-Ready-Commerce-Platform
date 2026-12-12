@@ -1,4 +1,3 @@
 # Handover
-V0.0.3 docs only, base d65429baf19f824e67f79de87845d7127f134385. Check actual HEAD for release. Owner approved governance only. T001 waiting; T002–T005 blocked. No app changes, no deploy/ads. Retest cross-LLM after release. Open SKU/budget/visibility/license/PoC criteria.
 
-D15 approved: apply concise reporting and progressive context; model routing advisory. T001 remains waiting. Check HEAD for latest documentation commit.
+V0.1 PoC, branch `feature/t002-commerce-poc`, base `cbebf3d2e56744c75f93c9d1a28786990777fa15`. T001 DONE. T002 VERIFICATION. Chạy thử từ `poc/README.md`. Kết quả native Windows tại `docs/TEST_REPORT.md`. Docker Compose cần CI xác nhận và Oracle ARM64 staging chờ có VM. T003 test admin cập nhật SKU, giá/tồn và COD giả lập sau khi T002 qua gate. D15 concise reporting và model routing advisory áp dụng tiếp.
