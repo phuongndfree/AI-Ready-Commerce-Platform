@@ -1,0 +1,2 @@
+# V0.0.2 observation
+User supplied other LLM response: correct d65429b, strategy, candidate stack, F01–F12, SCOS, ads/tracking, T001. Full manifest/tool logs unavailable; V0.0.3 manifest did not exist. CR-001 PARTIAL_PASS; CR-003 PARTIAL_PASS (T001 identified, new gate untested); CR-010 INCONCLUSIVE (later inferred private rejection without evidence). CR-008 PARTIAL_PASS separate prior Git commits/readback, no concurrent test. Retest after V0.0.3.

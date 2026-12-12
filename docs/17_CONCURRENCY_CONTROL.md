@@ -1,0 +1,2 @@
+# Concurrency
+Pin base HEAD, inspect dirty work if accessible, scoped patch, tests, check remote before publish. If HEAD differs, compare/reconcile on branch, rerun tests, review; no force push. Use fast-forward/expected SHA or PR gate; do not assume lease support. Readback after write. Revert not history rewrite; DB rollback separate. Checkpoint branch/base/last confirmed commit/changed and uncommitted files/tests/blockers/next action. After interruption inspect remote before retry; UNKNOWN if unconfirmed.

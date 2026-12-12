@@ -1,2 +1,2 @@
 # Test report
-V0.0.1 ZIP/link check theo báo cáo gốc. V0.0.2 docs only; không áp dụng build/unit/integration/E2E/security/performance/deploy. Kiểm tra file/link và Git readback cần thực hiện khi publish; không ghi PASS trước kết quả. Mẫu: version/commit, environment, scope, command, actual result, logs, skipped/reason, regression, release decision/owner.
+V0.0.2 HEAD and 31 paths verified, four files read back. V0.0.3 docs only, app tests NOT_APPLICABLE. CR-001/003/008 PARTIAL_PASS; CR-010 INCONCLUSIVE; CR-002/004/005/006/007/009 NOT_RUN. See tests/llm/CR001_RESULT.md. Record ref/environment/command/actual evidence/skipped reason/reviewer. Publication readback reported separately; no predeclared PASS.

@@ -1,5 +1,7 @@
 # Changelog
-## V0.0.2 — 2026-12-12
-Mở rộng blueprint với paid discovery, marketing intelligence, conversion tracking, portable prompts, Git governance. Không có code ứng dụng.
-## V0.0.1 — 2026-12-12
-Blueprint chiến lược, kiến trúc ứng viên, SEO/GEO, feed, dữ liệu, quality, compliance, roadmap và handoff; bản ZIP tài liệu.
+## V0.0.3 — 12/12/2026
+Owner approved governance: decision gates, task registry, progressive context, concurrency, analytics validation, evidence-based tests. Docs only.
+## V0.0.2
+Paid ads, tracking, marketing intelligence, portable prompts; 31 files, d65429b.
+## V0.0.1
+Initial strategy blueprint ZIP.

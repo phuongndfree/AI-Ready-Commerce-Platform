@@ -1,0 +1,2 @@
+# Lifecycle
+BACKLOG → WAITING_FOR_APPROVAL → READY → IN_PROGRESS → REVIEW → VERIFICATION → DONE. Exceptions BLOCKED/FAILED/PAUSED/CANCELLED/REOPENED with reason and next action. READY requires dependencies and approval; DONE requires acceptance evidence. Task fields: ID/version/status/priority/dependencies/approval evidence/implementation allowed/allowed and forbidden paths/required docs/source/tests/acceptance/rollback/base/checkpoint/next action. Keep index synchronized. No automatic approval.

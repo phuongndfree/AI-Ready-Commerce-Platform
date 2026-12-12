@@ -1,0 +1,2 @@
+# Context integrity
+L0 START_HERE/AGENTS; L1 state/decisions/roadmap/issues/test report/task index/governance; L2 active task/handover/required docs; L3 source/schema/tests; L4 history/logs as needed. Pin SHA. Manifest path/ref/READ/PARTIAL/UNAVAILABLE/blob SHA if available/evidence heading. Missing mandatory file: report partial and stop writes; request snapshot. No fabricated evidence. SCOS heuristic, normalized [0,1], nonnegative weights sum 1, NA not zero, imputation only documented. Volume differs from intent, score differs from profit.

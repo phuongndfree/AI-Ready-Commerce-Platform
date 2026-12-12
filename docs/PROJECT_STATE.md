@@ -1,4 +1,2 @@
-# Project state — V0.0.2
-12/12/2026. Blueprint tài liệu, chưa có app/database/server/CI/test ứng dụng. V0.0.1 ZIP là nền tảng; repository đã khởi tạo README tại c5e93488b1db2055d1d54864e50603565314a1e3. Kiểm tra HEAD thực tế để xác định commit phát hành; không ghi SHA tự tham chiếu.
-Đã soạn chiến lược, kiến trúc ứng viên, SEO/GEO, agentic, paid, tracking, marketing intelligence, quality/compliance, prompts/handoff. Chưa chốt brand/domain, SKU/giá, budget, geo, hồ sơ, payment, VPS, license, stack. Repo visibility cần kiểm tra (metadata trước đó public).
-Next T001: chủ dự án duyệt blueprint/MVP và phạm vi PoC; đầu ra quyết định nhóm sản phẩm, budget/hạ tầng, quyền repo, acceptance PoC. Chỉ sau duyệt mới V0.1. Không deploy.
+# V0.0.3 state
+Docs only; base d65429baf19f824e67f79de87845d7127f134385. Owner approved governance, not MVP or production stack. No app/database/server/CI. Check actual HEAD for release SHA. T001 WAITING_FOR_APPROVAL; T002–T005 BLOCKED. Open brand/domain/SKU/budget/geo/legal/payment/VPS/visibility/license. No deploy or ads. See tasks/TASK_INDEX.md and handover/CURRENT.md.

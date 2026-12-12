@@ -1,4 +1,20 @@
-# Decision log
-D01 yêu cầu: V0.0.1 docs only; D02 yêu cầu: VN, sản phẩm riêng, LLM; D03 đề xuất Next/Medusa/Payload, PoC so WooCommerce/Django; D04 đề xuất linh chi/quà trước; D05 đề xuất reuse source, không multi-tenant; D06 đề xuất SEO/feed trước ACP/UCP/MCP; D07 đề xuất COD trước online; D08 đề xuất private repo, chưa license; D09 đề xuất AI hỗ trợ, human review.
-D10 yêu cầu: V0.0.2 bổ sung paid ads, marketing intelligence, tracking, portable prompts, xuất bản GitHub; D11 đề xuất adapter đa nền tảng, consent và COD delivered KPI; D12 đề xuất branch ngắn + PR sau docs, không cần develop dài hạn nếu một người; D13 yêu cầu Git là nguồn trạng thái, handoff không phụ thuộc chat.
-ADR ghi bối cảnh, phương án, người duyệt, ngày, hệ quả, điều kiện đảo; không biến đề xuất thành đã duyệt.
+# Decisions
+Approval: PROPOSED/APPROVED/REJECTED/SUPERSEDED. Implementation: NOT_STARTED/IN_PROGRESS/IMPLEMENTED/VERIFIED/FAILED/BLOCKED/NOT_APPLICABLE. Owner alone approves; AI records explicit evidence, never infers. VERIFIED requires test evidence.
+|ID|Decision|Approval|Implementation|Evidence|
+|---|---|---|---|---|
+|D01|V0.0.1 docs only|APPROVED|IMPLEMENTED|Owner request|
+|D02|VN own products, LLM discovery|APPROVED|NOT_APPLICABLE|Owner request|
+|D03|Next/Medusa/Payload vs alternatives|PROPOSED|NOT_STARTED|PoC first|
+|D04|Linh chi/quà/handmade MVP|PROPOSED|NOT_STARTED|SKU pending|
+|D05|Reuse source, no multi-tenant|PROPOSED|NOT_STARTED| |
+|D06|SEO/feed before protocols|PROPOSED|NOT_STARTED| |
+|D07|COD first|PROPOSED|NOT_STARTED| |
+|D08A|Private repo|PROPOSED|NOT_STARTED|Public observed, owner choice unknown|
+|D08B|License|PROPOSED|NOT_STARTED| |
+|D09|AI support/human review|PROPOSED|NOT_STARTED|Safety rules remain binding|
+|D10|V0.0.2 marketing/tracking/prompts|APPROVED|IMPLEMENTED|Owner request, d65429b|
+|D11|Adapters/consent|PROPOSED|NOT_STARTED| |
+|D12|Short branches/PR|PROPOSED|NOT_STARTED| |
+|D13|Git source of state/handoff|APPROVED|IMPLEMENTED|Owner request|
+|D14|V0.0.3 governance docs only|APPROVED|IMPLEMENTED|Owner explicitly agreed 12/12/2026|
+ADR: context, alternatives, owner evidence/date, consequences, rollback. D14 does not approve MVP/stack/budget.

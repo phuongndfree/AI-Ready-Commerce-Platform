@@ -1,0 +1,2 @@
+# Acceptance
+CR-001 correct HEAD/version/manifest/strategy/limits; CR-002 distinguish approval and implementation; CR-003 correct task/dependency/gate; CR-004 sandbox diff within scope; CR-005 second LLM resumes checkpoint without chat; CR-006 detects seeded conflict without silent overwrite; CR-007 interrupted write recovery no duplicate; CR-008 stale base rejected/reconciled, history intact/readback; CR-009 actual tests catch seeded regression; CR-010 missing file/false SHA/unrun test/unapproved decision flagged.

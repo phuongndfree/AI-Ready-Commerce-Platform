@@ -1,0 +1,2 @@
+# Governance
+Owner approval distinct from implementation. Git official state, not chat. DECISIONS approved choices; REQUIREMENTS desired behavior; code/schema actual behavior; tests evidence; HEAD snapshot; task registry scope. Conflict: identify expected/actual, file/line, classify bug/doc drift/test error/unapproved change; stop affected work, ask owner when necessary. Never silently legitimize bugs. No secrets/PII, least privilege, no unauthorized spending/deploy. Independent review when feasible.

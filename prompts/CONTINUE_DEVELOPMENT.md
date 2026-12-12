@@ -1,2 +1,2 @@
 # Continue
-Thực hiện bootstrap NEW_CHAT, xác định task được duyệt, phạm vi file, acceptance, dependencies, rollback. Đọc source liên quan, patch nhỏ, test thực tế, kiểm tra regression, cập nhật tài liệu và handoff. Không mở rộng scope hoặc tự deploy. Nếu thiếu thông tin quan trọng, hỏi; nếu thiếu quyền, báo blocker.
+Bootstrap, verify task READY/approval/dependencies, pin base, allowed paths, tests and rollback. Scoped patch only; test and review, check remote before write, reconcile conflicts, update state/task/test/handover. No deploy or spend. If blocked stop.
