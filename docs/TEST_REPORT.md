@@ -30,4 +30,5 @@ Base `60aaf1c0af3f2fefeb4123628a4d9cf98f3c5d07`. Windows x86-64, Node.js 24.24.0
 | PostgreSQL mới và phục hồi bản sao T002, migration và seed chạy lại | PASS |
 | `node scripts/commerce-e2e.mjs` | PASS. Admin API tạo SKU, đổi giá 100.000 → 123.000 VND và tồn 3 → 1. Storefront phản ánh ngay, thêm/bỏ sản phẩm và từ chối vượt tồn. |
 | COD giả lập và tồn | PASS. Đơn 148.000 VND gồm phí giao giả lập. Gửi lại xác nhận với cookie cũ chỉ có một đơn. Admin cho thấy tồn kho giữ chỗ 1, storefront báo hết hàng. |
+| Docker Compose Linux x86-64 từ checkout sạch | PASS trên [GitHub Actions](https://github.com/phuongndfree/AI-Ready-Commerce-Platform/actions/runs/49001248704), commit `3e99fe5696cd1a5d2342aab72d34924a81b06052`. Build, smoke, seed lại, phục hồi DB và toàn bộ luồng COD. |
 | Oracle ARM64 staging | NOT_RUN, chờ có VM. |

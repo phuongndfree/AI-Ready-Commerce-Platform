@@ -19,5 +19,5 @@ Approval: PROPOSED/APPROVED/REJECTED/SUPERSEDED. Implementation: NOT_STARTED/IN_
 |D14|V0.0.3 governance docs only|APPROVED|IMPLEMENTED|Owner explicitly agreed 12/12/2026|
 |D15|Concise execution, token efficiency and advisory model routing|APPROVED|IMPLEMENTED|Owner explicitly agreed 12/12/2026; docs only, effectiveness unverified|
 |D16|Local T002 PoC: Next.js + Medusa + PostgreSQL, three sample SKUs, zero spend, defer Payload|APPROVED|VERIFIED|Owner confirmed scope 12/12/2026. Windows native and [Linux Compose CI](https://github.com/phuongndfree/AI-Ready-Commerce-Platform/actions/runs/48996939348) passed. Production stack approval belongs to T005.|
-|D17|T003 thử một luồng SKU, giá/tồn, giỏ và COD bằng dữ liệu giả|APPROVED|IMPLEMENTED|Owner đã duyệt phạm vi. Xem T003 và TEST_REPORT.|
+|D17|T003 thử một luồng SKU, giá/tồn, giỏ và COD bằng dữ liệu giả|APPROVED|VERIFIED|Owner đã duyệt phạm vi. Windows native và [Linux Compose CI](https://github.com/phuongndfree/AI-Ready-Commerce-Platform/actions/runs/49001248704) PASS.|
 ADR: context, alternatives, owner evidence/date, consequences, rollback. D14 does not approve MVP/stack/budget.
