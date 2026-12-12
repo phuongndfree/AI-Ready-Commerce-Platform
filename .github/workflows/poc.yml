@@ -2,7 +2,7 @@ name: Commerce PoC
 
 on:
   push:
-    branches: ["feature/t002-commerce-poc"]
+    branches: ["feature/t002-commerce-poc", "feature/t003-demo-checkout"]
     paths: ["poc/**", ".github/workflows/poc.yml"]
   pull_request:
     paths: ["poc/**", ".github/workflows/poc.yml"]
@@ -44,6 +44,13 @@ jobs:
           handles=$(docker compose exec -T db psql -U arcp -d arcp_restore -Atc "SELECT string_agg(handle, ',' ORDER BY handle) FROM product")
           test "$handles" = "hop-qua-go,linh-chi-kho,thiep-thu-cong"
           docker stats --no-stream $(docker compose ps -q)
+
+      - name: Test Admin SKU, storefront and COD end to end
+        run: |
+          export ARCP_E2E_PASSWORD=$(node -e 'console.log(require("crypto").randomBytes(24).toString("hex"))')
+          echo "::add-mask::$ARCP_E2E_PASSWORD"
+          docker compose exec -T backend pnpm exec medusa user -e poc-ci@example.invalid -p "$ARCP_E2E_PASSWORD"
+          node scripts/commerce-e2e.mjs
 
       - name: Show container logs on failure
         if: failure()
