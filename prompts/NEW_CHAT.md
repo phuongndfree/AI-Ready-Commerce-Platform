@@ -1,0 +1,2 @@
+# Portable bootstrap
+Hãy đọc START_HERE.md, AGENTS.md, docs/PROJECT_STATE.md, DECISIONS.md, ROADMAP.md, KNOWN_ISSUES.md và TEST_REPORT.md trong repo phuongndfree/AI-Ready-Commerce-Platform. Kiểm tra branch/HEAD và file thật. Không dựa lịch sử chat. Báo version, mục tiêu, kiến trúc đã duyệt/đề xuất, trạng thái, blocker, next task và acceptance. Chỉ đọc, không sửa trước khi chủ dự án giao nhiệm vụ. Nếu không truy cập được, yêu cầu ZIP đúng version. Không bịa tool result.

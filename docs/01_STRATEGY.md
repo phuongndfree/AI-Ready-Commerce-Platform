@@ -1,0 +1,5 @@
+# Chiến lược
+Sở hữu thương hiệu, dữ liệu, nội dung, khách hàng; bán trực tiếp tại Việt Nam. LLM thay đổi discovery là giả thuyết, không đảm bảo thay sàn. Google, Zalo, Shopee, TikTok vẫn bổ trợ.
+Danh mục: linh chi khô (nguồn gốc, lô, bảo quản); hộp quà cao cấp (mùa vụ, bao bì, B2B, cá nhân hóa); handmade/in 3D (công suất, IP, an toàn); trà/nước linh chi (hạn dùng, kiểm nghiệm); rượu ngâm (chỉ sau rà soát pháp lý); đồ ăn sáng/khuya (menu, giao địa phương, hao hụt); pest control (lead, khảo sát, báo giá, hóa chất, năng lực). Đề xuất MVP linh chi khô + hộp quà + handmade; tách brand đồ ăn/pest, tái sử dụng source, chưa multi-tenant.
+Phễu: nhu cầu → bài hữu ích hoặc quảng cáo → landing phù hợp → sản phẩm → đơn → giao → phản hồi. Không spam hoặc gắn sản phẩm không liên quan. Organic SEO/GEO, paid discovery và agentic transaction độc lập; quảng cáo không mua thứ hạng câu trả lời AI.
+Lãi đóng góp = doanh thu thuần − nguyên liệu − bao bì − gia công − phí thanh toán − hỗ trợ vận chuyển − hoàn/hủy − chi phí biến đổi khác. Theo dõi CAC, mua lặp, công suất, hao hụt. Chưa có dữ liệu dự báo.

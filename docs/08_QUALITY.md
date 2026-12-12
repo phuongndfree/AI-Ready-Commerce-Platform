@@ -1,0 +1,4 @@
+# Quality
+Static/type/lint; unit giá/phí/tồn/quyền; integration DB/API/migration/webhook; E2E admin SKU/bài, storefront, giỏ, đơn/hủy/mobile; SEO HTML/canonical/sitemap/JSON-LD/redirect/feed parity; security auth/IDOR/CSRF/XSS/upload/rate limit; restore/accessibility/performance. Concurrent checkout, retry, hết hàng, giá đổi, lỗi giao; không dữ liệu khách thật.
+Release gate build/test, backup/migration rollback (code rollback không tự rollback DB), staging smoke, secrets/dependency/RBAC, owner approval, monitored deploy. Incident dừng rollout, bảo toàn đơn, rollback, log.
+Private repo đề xuất; TLS/firewall/SSH least privilege, secrets ngoài Git, log không PII, healthcheck, cảnh báo disk/backup, offsite DB/object storage, restore drill, RPO/RTO chờ duyệt. Không mặc định CentOS 8 cũ. Handoff checkpoint, file/test/lỗi/decision/next task.

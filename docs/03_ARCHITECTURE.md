@@ -1,0 +1,5 @@
+# Kiến trúc ứng viên
+Next.js SSR/SSG + TypeScript/Node + Tailwind/shadcn → Medusa commerce API + Payload CMS → PostgreSQL + S3/R2. REST/OpenAPI; Redis chỉ khi cần; Python batch phân tích trước service; Vitest/Playwright; Docker, Linux VPS còn hỗ trợ, Nginx/TLS, GitHub CI. Medusa nguồn sự thật SKU/giá/tồn/đơn; CMS tham chiếu ID; schema/migration độc lập; feed là projection. Admin tách quyền; analytics/jobs ngoài checkout. Không multi-tenant/microservices sớm.
+Discovery SEO/GEO/Ads → landing/storefront → commerce → event outbox/analytics → marketing intelligence → đề xuất thử nghiệm. Adapter theo nền tảng, không khóa OpenAI.
+So sánh WooCommerce (nhanh, plugin), Shopify (phí/quyền kiểm soát), Django/Wagtail (Python, cần commerce), Vendure, Next tự viết (rủi ro nghiệp vụ). SEO không phụ thuộc ngôn ngữ.
+PoC: starter chính thức, compatibility/license, tài nguyên VPS, admin, SKU/variant, tồn, COD thử, CMS, SSR, JSON-LD, feed, restore, build/test; so công sức với WooCommerce. Nếu quá phức tạp giảm CMS hoặc đổi stack, ADR. Chưa chốt stack.

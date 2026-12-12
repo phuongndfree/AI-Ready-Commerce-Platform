@@ -1,0 +1,3 @@
+# Agentic commerce
+Discovery, recommendation và transaction khác nhau; website tự bán được dù AI shopping chưa hỗ trợ VN. HTML/structured data → feed nội bộ ID/title/description/URL/ảnh/brand/GTIN thật/price/currency/availability/condition/shipping/returns/timestamp/eligibility → validate parity → adapter Merchant Center/OpenAI feed khi đủ điều kiện → API đọc giá/tồn có rate limit/version → ACP/UCP khi phù hợp; MCP tùy use case. API không đảm bảo AI tự phát hiện.
+Quote có hạn, server xác nhận giá/tồn/phí, consent, idempotency, auth, audit, webhook dedup, sandbox checkout/refund; không tin giá agent gửi, không lộ PII/keys, không tự mua thiếu ủy quyền. Loại SKU hạn chế theo nền tảng; kiểm tra eligibility VN và policy hiện hành.
